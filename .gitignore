@@ -1,0 +1,12 @@
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+build/
+dist/
+*.egg-info/
+.coverage
+htmlcov/
+manifest.json
+source-manifest.json
+build-manifest.json
